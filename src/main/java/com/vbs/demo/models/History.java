@@ -22,4 +22,5 @@ public class History {
     @CreationTimestamp
     @Column(nullable = false,updatable = false)
     LocalDateTime date;
+
 }
